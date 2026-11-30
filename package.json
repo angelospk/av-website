@@ -6,6 +6,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "test": "astro build && node --test \"tests/*.test.mjs\"",
     "import-project": "node scripts/import-project.mjs",
     "backup": "node scripts/backup.mjs"
   },

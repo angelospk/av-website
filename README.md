@@ -37,6 +37,7 @@ Site του τεχνικού γραφείου Αλέξανδρου Βλάχου,
 npm ci
 npm run dev        # http://localhost:4321/   CMS: /admin/index.html
 npm run build      # ελέγχει το περιεχόμενο και φτιάχνει το dist/
+npm test           # build + έλεγχος links/anchors/assets στο dist/ + smoke tests (χωρίς δίκτυο)
 ```
 
 ## Αρχεία
